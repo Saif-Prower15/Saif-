@@ -5,7 +5,7 @@ from google import genai
 
 TOKEN = os.environ.get("DISCORD_TOKEN")
 KEY = os.environ.get("GEMINI_API_KEY")
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.0-flash")
 if not TOKEN or not KEY:
     sys.exit("Missing DISCORD_TOKEN and/or GEMINI_API_KEY")
 
